@@ -59,7 +59,23 @@ End-to-end SaaS platform, built and shipped solo:
 
 ## Screenshots
 
-*(add 3–5 screenshots: nutritionist dashboard, AI plan generation, patient intake, lab marker view, admin credits panel)*
+### Nutritionist dashboard
+![Dashboard](screenshots/01-dashboard.png)
+
+### Lead management
+![Leads](screenshots/02-leads.png)
+
+### Patient reports
+![Reports](screenshots/03-all-reports.png)
+
+### India-specific food library
+![Food Library](screenshots/04-food-library.png)
+
+### Blood report parsing (Gemini OCR → structured lab markers)
+![Blood Reports](screenshots/05-blood-reports.png)
+
+### Admin food editor
+![Admin Food Editor](screenshots/16-admin-food-editor.png)
 
 ## Why this was hard
 
